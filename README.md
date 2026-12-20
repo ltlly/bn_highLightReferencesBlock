@@ -9,4 +9,4 @@ Author: **ltlly**
 ![alt text](image-1.png)
 ## License
 
-This plugin is released under an [MIT license](./license).
+This plugin is released under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE).
